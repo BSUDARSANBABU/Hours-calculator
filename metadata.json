@@ -1,0 +1,6 @@
+{
+  "name": "sbandapa Hours Calculator",
+  "description": "An extension-styled draggable and minimizable Hours Calculator widget for Firefox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
